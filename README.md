@@ -1,6 +1,6 @@
 ##  Ellen Freitas 🎲🖥️ 
 
-## 👩🏽‍💻 Sobre mim  
+## 👩🏽‍💻 Sobre mim
 
 Profissional da área de dados, com experiência em Business Intelligence, análise de informações e automação de processos. Minha atuação é voltada ao desenvolvimento de soluções analíticas que transformam dados em informações estratégicas, apoiando a tomada de decisão e a otimização de processos.
 
