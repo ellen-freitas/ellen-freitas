@@ -1,4 +1,4 @@
-##  Ellen Freitas | Data Analytics 🎲🖥️ 
+##  Ellen Freitas 🎲🖥️ 
 
 ## 👩🏽‍💻 Sobre mim
 
