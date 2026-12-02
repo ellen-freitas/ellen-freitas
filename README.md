@@ -28,8 +28,8 @@ Profissional da área de dados, com experiência em Business Intelligence, anál
    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </div>
 
+
 <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ellen-freitas/ellen-freitas/output/github-contribution-grid-snake-dark.svg">
-<br><br>
 
 ## 📧 Contato
 
