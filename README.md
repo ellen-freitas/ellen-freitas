@@ -1,5 +1,4 @@
-##  Ellen Freitas 🎲🖥️ 
-
+##  Ellen Freitas | Data Analytics •  Business Intelligence • Customer Experience 🎲🖥️   
 ## 👩🏽‍💻 Sobre mim  
 
 Profissional da área de dados, com experiência em Business Intelligence, análise de informações e automação de processos. Minha atuação é voltada ao desenvolvimento de soluções analíticas que transformam dados em informações estratégicas, apoiando a tomada de decisão e a otimização de processos.
@@ -13,12 +12,10 @@ Profissional da área de dados, com experiência em Business Intelligence, anál
 
 ## 🎓 Formação Acadêmica
 
-- **Bacharelado em Ciência da Computação**  
-Universidade Cidade de São Paulo (UNICID)  
-7º período | Graduação em andamento.
-
-## 
-
+- **Bacharelado em Ciência da Computação**
+  Universidade Cidade de São Paulo (UNICID)
+  7º período | Graduação em andamento
+##
 <div>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
@@ -46,6 +43,8 @@ Universidade Cidade de São Paulo (UNICID)
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Rodapé" />
+
+
 
 
 
