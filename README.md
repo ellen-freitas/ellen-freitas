@@ -12,7 +12,7 @@ Profissional da área de dados, com experiência em Business Intelligence, anál
 
 ## 🎓 Formação Acadêmica
 
-- **Bacharelado em Ciência da Computação** |
+- **Bacharelado em Ciência da Computação** -
   Universidade Cidade de São Paulo (UNICID)
   7º período | Graduação em andamento
 ##
