@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F783AC,100:B197FC&height=100&section=header" width="100%" alt="" />
-
 <div align="center">
 
 ## Ellen Freitas 🎲🖥️୨ৎ
