@@ -17,7 +17,7 @@ Profissional da área de dados, com experiência em Business Intelligence, anál
 
 - **Bacharelado em Ciência da Computação** -
 Universidade Cidade de São Paulo (UNICID)
-7º período | Graduação em andamento
+8º período | Graduação em andamento
 ## 
 <div>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
