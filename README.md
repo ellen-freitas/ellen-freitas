@@ -8,18 +8,17 @@ Profissional da área de dados, com experiência em Business Intelligence, anál
 
 ## ⭐ Projetos em destaque
 
-### 🤖 [GisaFlow](https://github.com/ellen-freitas/gisa-flow)
-Plataforma web que combina análise de dados e inteligência artificial para acompanhar demandas, identificar gargalos operacionais e avaliar a capacidade das equipes.
+### 📈 [Dashboard Comercial](https://github.com/ellen-freitas/dashboard-comercial)
+Dashboard em Power BI para acompanhar faturamento, metas, ticket médio e vendas de cursos online.
 
 ### 🛒 [Dashboard E-commerce](https://github.com/ellen-freitas/dashboard-ecommerce)
 Dashboard em Power BI com análise de faturamento, volume de vendas e desempenho por categoria de produto e canal.
 
-### 📈 [Dashboard Comercial](https://github.com/ellen-freitas/dashboard-comercial)
-Dashboard em Power BI para acompanhar faturamento, metas, ticket médio e vendas de cursos online.
-
 ### 🍔 [Landing Page FOOD](https://github.com/ellen-freitas/lagin-page-repansiva)
 Página de cardápio para restaurante, feita como exercício de HTML e CSS. 
 
+### 🤖 [GisaFlow](https://github.com/ellen-freitas/gisa-flow)
+Plataforma web que combina análise de dados e inteligência artificial para acompanhar demandas, identificar gargalos operacionais e avaliar a capacidade das equipes.
 
 **Tecnologias e conhecimentos:**
 
